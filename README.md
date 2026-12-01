@@ -85,6 +85,10 @@ Saída: uma linha `PASS`/`WARN`/`FAIL`/`INFO`/`SKIP` por item. O código de saí
 
 Material de referência. Revise cada valor para o seu ambiente antes de aplicar; teste em um servidor ou site de homologação.
 
+## Contexto
+
+Material de referência construído a partir da operação de um ambiente de produção que administro, sem dados, nomes ou infraestrutura de clientes. Escrito com assistência de IA. Critérios, decisões e validação dos controles são de minha autoria.
+
 ## Licença
 
 [MIT](LICENSE). © 2026 Lygia Teixeira.
